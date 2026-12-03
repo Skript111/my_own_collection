@@ -1,0 +1,9 @@
+- name: Single task playbook
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Create a text file
+      my_own_namespace.yandex_cloud_elk.my_own_module:
+        path: /tmp/single_task.txt
+        content: "Hello from single task playbook\n"

@@ -1,0 +1,22 @@
+---
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+authors:
+  - Skript111
+description: Custom collection with my_own_module and my_own_role
+license:
+  - GPL-3.0-or-later
+license_file: ''
+tags:
+  - ansible
+  - module
+  - netology
+dependencies: {}
+repository: https://github.com/Skript111/my_own_collection
+documentation: https://github.com/Skript111/my_own_collection/blob/main/README.md
+homepage: https://github.com/Skript111/my_own_collection
+issues: https://github.com/Skript111/my_own_collection/issues
+build_ignore:
+  - '*.tar.gz'
