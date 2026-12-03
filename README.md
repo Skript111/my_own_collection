@@ -19,10 +19,10 @@
 
 ## Параметры модуля
 
-| Параметр  | Тип  | Обязательный | Описание                    |
-|-----------|------|--------------|-----------------------------|
-| `path`    | str  | да           | Путь к создаваемому файлу   |
-| `content` | str  | да           | Содержимое файла            |
+ Параметр   Тип   Обязательный  Описание                    
+------------------------------------------------------------
+ `path`     str      да         Путь к создаваемому файлу   
+ `content`  str      да         Содержимое файла            
 
 ## Структура коллекции
 
@@ -46,7 +46,7 @@ echo '{"ANSIBLE_MODULE_ARGS": {"path": "/tmp/test_module.txt", "content": "hello
 
 Первый запуск — `changed: true`, повторный — `changed: false`.
 
-![Локальная проверка модуля](img/Снимок экрана 2026-12-03 095403.png)
+![Локальная проверка модуля](img/1.png)
 
 ## Шаг 5. Single task playbook
 
@@ -66,7 +66,7 @@ echo '{"ANSIBLE_MODULE_ARGS": {"path": "/tmp/test_module.txt", "content": "hello
 
 Первый запуск — `changed=1`, второй — `changed=0`.
 
-![Идемпотентность playbook](img/Снимок экрана 2026-12-03 095501.png)
+![Идемпотентность playbook](img/2.png)
 
 ## Шаг 15. Установка коллекции из локального архива
 
@@ -74,7 +74,7 @@ echo '{"ANSIBLE_MODULE_ARGS": {"path": "/tmp/test_module.txt", "content": "hello
 ansible-galaxy collection install my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz -p ./collections
 ```
 
-![Установка коллекции](img/Снимок экрана 2026-12-03 095957.png)
+![Установка коллекции](img/3.png)
 
 ## Шаг 16. Запуск playbook с ролью из установленной коллекции
 
@@ -82,7 +82,7 @@ ansible-galaxy collection install my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz
 ansible-playbook playbook_role.yml
 ```
 
-![Запуск playbook](img/Снимок экрана 2026-12-03 100043.png)
+![Запуск playbook](img/4.png)
 
 ## Как повторить
 
