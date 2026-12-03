@@ -46,7 +46,7 @@ echo '{"ANSIBLE_MODULE_ARGS": {"path": "/tmp/test_module.txt", "content": "hello
 
 Первый запуск — `changed: true`, повторный — `changed: false`.
 
-![Локальная проверка модуля](img/1.png)
+![Локальная проверка модуля](img/01.png)
 
 ## Шаг 5. Single task playbook
 
@@ -66,7 +66,7 @@ echo '{"ANSIBLE_MODULE_ARGS": {"path": "/tmp/test_module.txt", "content": "hello
 
 Первый запуск — `changed=1`, второй — `changed=0`.
 
-![Идемпотентность playbook](img/2.png)
+![Идемпотентность playbook](img/02.png)
 
 ## Шаг 15. Установка коллекции из локального архива
 
@@ -74,7 +74,7 @@ echo '{"ANSIBLE_MODULE_ARGS": {"path": "/tmp/test_module.txt", "content": "hello
 ansible-galaxy collection install my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz -p ./collections
 ```
 
-![Установка коллекции](img/3.png)
+![Установка коллекции](img/03.png)
 
 ## Шаг 16. Запуск playbook с ролью из установленной коллекции
 
@@ -82,7 +82,7 @@ ansible-galaxy collection install my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz
 ansible-playbook playbook_role.yml
 ```
 
-![Запуск playbook](img/4.png)
+![Запуск playbook](img/04.png)
 
 ## Как повторить
 
